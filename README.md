@@ -4,8 +4,6 @@
 
 Software engineer focused on full-stack and backend web development. M.S. in Computer Science at Boston University (December 2026); B.S. in Computer Science and Data Science from UW-Madison.
 
-Looking for new grad software engineering roles starting in 2027.
-
 [Portfolio](https://www.jimmyhe05.com) · [Resume](https://www.jimmyhe05.com/jimmy_he_resume.pdf) · [LinkedIn](https://linkedin.com/in/jimmyhe05) · [Email](mailto:jimmyhe05@gmail.com)
 
 ---
